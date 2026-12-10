@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://akaxi6.github.io/IGSW/"><img src="./assets/link-project.svg" width="150" alt="IGSW project page" /></a>
-  <a href="https://arxiv.org/abs/2611.04374"><img src="./assets/link-paper.svg" width="165" alt="Read the IGSW paper on arXiv" /></a>
+  <a href="https://akaxi6.github.io/IGSW/"><img src="./assets/link-project.svg" width="140" alt="IGSW project page" /></a>
+  <a href="https://arxiv.org/abs/2611.04374"><img src="./assets/link-paper.svg" width="150" alt="Read the IGSW paper on arXiv" /></a>
   <a href="https://github.com/Akaxi6/IGSW_IntrinsicGSWeather"><img src="./assets/link-repository.svg" width="143" alt="IGSW repository" /></a>
   <a href="https://blog.csdn.net/Akaxi1"><img src="./assets/link-blog.svg" width="133" alt="CSDN blog" /></a>
 </p>
