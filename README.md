@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Akaxi — Zhongquan Wang, Chongqing University. Reconstruct the world. Edit the weather. 3D/4D vision, Gaussian splatting, autonomous driving." />
+  <img src="./assets/hero.webp" width="100%" alt="Akaxi — Zhongquan Wang, Chongqing University. Reconstruct the world. Edit the weather. 3D/4D vision, Gaussian splatting, autonomous driving." />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ I work on **3D / 4D scene reconstruction**, **Gaussian splatting**, and **contro
 ### Selected research
 
 <a href="https://akaxi6.github.io/IGSW/">
-  <img src="./assets/igsw-showcase.png" width="100%" alt="IGSW on nuScenes: the original driving scene alongside its rain and snow reconstructions." />
+  <img src="./assets/igsw-showcase.webp" width="100%" alt="IGSW on nuScenes: the original driving scene alongside its rain and snow reconstructions." />
 </a>
 
 **IGSW: Multi-Weather Urban Scene Reconstruction with Intrinsic-Decoupled Gaussian Splatting**  
